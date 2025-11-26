@@ -1,0 +1,7 @@
+Added product: Sauce Labs Backpack
+购物车中有 1 个商品
+购物车中有 1 个商品
+商品总价: Item total: $29.99
+税费: Tax: $2.40
+订单总价: Total: $32.39
+完整的购物流程测试通过!
